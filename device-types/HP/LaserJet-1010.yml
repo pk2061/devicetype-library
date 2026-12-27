@@ -5,14 +5,14 @@ slug: hp-laserjet-1010
 part_number: Q2460A
 u_height: 0
 is_full_depth: false
-weight: 5,9
+weight: 5.9
 weight_unit: kg
 power-ports:
   - name: PSU1
     type: iec-60320-c14
     maximum_draw: 250
     allocated_draw: 2
-interfaces:
-  - name: USB B
+rear-ports:
+  - name: USB 
     type: usb-b
 comments: '[HP LaserJet 1010 Series Product Specs](https://docs.rs-online.com/0585/0900766b80585d0f.pdf)'
