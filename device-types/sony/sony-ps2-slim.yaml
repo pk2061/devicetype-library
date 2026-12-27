@@ -11,7 +11,7 @@ comments: EU PS2 Slimm model from 2006
 power-ports:
   - name: PSU
     maximum_draw: 35
-front-ports
+front-ports:
 - name: USB
     type: usb-a
     positions: 2
