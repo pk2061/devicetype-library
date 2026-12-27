@@ -1,0 +1,27 @@
+---
+manufacturer: Nintendo
+model: Switch
+slug: nintendo-switch
+part_number: HAC-001(-01)
+
+u_height: 0
+is_full_depth: false
+
+weight: 0.88
+weight_unit: lb
+
+power-ports:
+  - name: PSU
+    type: usc-c
+interfaces:
+  - name: WiFi
+    type: ieee802.11ac
+rear-ports:
+  - name: USB
+    type: usb-c
+    positions: 1
+module-bays:
+  - name: USB-C DockPort
+    position: usb-c
+    label: USB-C
+comments: '[Nintendo Switch Technical Specs](https://www.nintendo.com/gaming-systems/switch/tech-specs/#switch-section)'
