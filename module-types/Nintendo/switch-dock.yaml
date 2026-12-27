@@ -4,7 +4,7 @@ model: Switch Dock
 part-number: HAC-007 / HEG-007
 comments: 'There is a version with (HEG-007) or without (HAC-007) LAN-port. [Technical Specs (Lan-Port Version):](https://www.nintendo.com/gaming-systems/switch/tech-specs/#dock-lan-section)'
 weight: 0.7
-weight-unit: lbs  
+weight_unit: lb  
 front-ports:
 - name: USB1
   type: usb-a
@@ -14,7 +14,7 @@ front-ports:
   description: USB 2.0
 rear-ports:
 - name: USB
-  type usb-a
+  type: usb-a
   description: USB 2.0 - Only on Model HAC-007
 interfaces:
   - name: '{module} Lan'
