@@ -12,7 +12,7 @@ weight_unit: lb
 
 power-ports:
   - name: PSU
-    type: usc-c
+    type: USB Type C
 interfaces:
   - name: WiFi
     type: ieee802.11ac
