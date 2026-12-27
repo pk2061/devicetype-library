@@ -1,0 +1,20 @@
+---
+manufacturer: Sony
+model: Playstation 2 Slim
+slug: sony-ps2-slim
+part_number: scph-77004
+u_height: 0
+is_full_depth: false
+weight: 0.900
+weight_unit: kg
+comments: EU PS2 Slimm model from 2006
+power-ports:
+  - name: PSU
+    maximum_draw: 35
+front-ports
+- name: USB
+    type: usb-a
+    positions: 2
+interfaces:
+  - name: Lan
+    type: 100base-tx
