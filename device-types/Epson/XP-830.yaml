@@ -1,0 +1,26 @@
+---
+manufacturer: Epson
+model: XP-830
+slug: epson-xp-830
+part_number: C11CE78402
+u_height: 0
+is_full_depth: false
+weight: 9.73
+weight_unit: kg
+power-ports:
+  - name: PSU
+    maximum_draw: 16
+    allocated_draw: 8.3
+interfaces:
+  - name: eth0
+    type: 100base-t
+  - name: WiFi
+    type: ieee802.11n
+  - name: FAX
+    type: other
+    description: RJ-11 Phone Line, Up to 33.6 kbps
+rear-ports:
+  - name: USB
+    type: usb-b
+    positions: 1
+comments: '[Epsin XP-830 Supprt Page](https://epson.com/Support/Printers/All-In-Ones/XP-Series/Epson-XP-830/s/SPT_C11CE78201)'
