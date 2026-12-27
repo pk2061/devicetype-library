@@ -13,8 +13,8 @@ power-ports:
     maximum_draw: 35
 front-ports:
 - name: USB
-    type: usb-a
-    positions: 2
+  type: usb-a
+  positions: 2
 interfaces:
   - name: Lan
     type: 100base-tx
